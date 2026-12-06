@@ -1,0 +1,28 @@
+{
+  "slug": "tiktok-shop-creator-viral-squad-gamification",
+  "name": "TikTok-Shop-Creator-Viral-Squad-Gamification-Engine",
+  "platform": "tiktok",
+  "niche": "TikTok Shop & TikTok for Business • Creator Commerce & Social Gamification",
+  "pitch_summary": "Automates affiliate commission tiers based on real-time viral conversion velocity while deploying Orkut-style 'VIP Community' badges to top-performing creators to drive retention and reduce churn. It reconciles live-commerce margin leakage against creator payout thresholds via TikTok Shop Webhooks.",
+  "price_display": "R$ 249,90/mês",
+  "actions": [
+    "sync_creator_velocity_metrics",
+    "calculate_dynamic_commission_tier",
+    "trigger_vip_badge_distribution"
+  ],
+  "sample_payload": {
+    "shop_id": "70928374651",
+    "creator_id": "user_998273",
+    "conversion_uplift_pct": 14.5,
+    "current_margin_buffer": 0.12,
+    "crono_coins_reward": 500,
+    "is_vip_eligible": true
+  },
+  "scopes": [
+    "shop.order.read",
+    "shop.affiliate.read",
+    "ads.management",
+    "creator.analytics.read"
+  ],
+  "payment_url": "https://buy.stripe.com/bJe8wR0NHg8G3tWawj9N03O"
+}
